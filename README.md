@@ -2,6 +2,10 @@
 
 # Laravel Rust LinkedIn Ads
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-linkedin-ads?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-linkedin-ads/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-linkedin-ads?style=flat-square)](LICENSE.md)
+
 LinkedIn Marketing API client for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - ad accounts;
