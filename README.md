@@ -24,7 +24,7 @@ Rust port of [jeffersongoncalves/laravel-linkedin-ads](https://github.com/jeffer
 
 ```toml
 [dependencies]
-laravel-rust-linkedin-ads = "0.2"
+jeffersongoncalves-laravel-rust-linkedin-ads = "0.2"
 ```
 
 ```rust

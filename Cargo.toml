@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-linkedin-ads"
+name = "jeffersongoncalves-laravel-rust-linkedin-ads"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "LinkedIn Marketing API client for Laravel for Rust: ad accounts, 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-linkedin-ads"
 keywords = ["laravel", "linkedin", "linkedin-ads", "advertising", "api-client"]
+
+[lib]
+name = "laravel_rust_linkedin_ads"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
